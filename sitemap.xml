@@ -10,11 +10,23 @@
     <loc>https://auto-ins.com.ua/pages/na-kogo-oformlyayetsya-avtocivilka/</loc>
     <lastmod>2026-08-17</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://auto-ins.com.ua/pages/avtocivilka-dlya-pensioneriv/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://auto-ins.com.ua/pages/sho-robiti-yaksho-zagubiv-polis-avtocivilki/</loc>
     <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://auto-ins.com.ua/pages/poshkodili-avto-v-yami-abo-na-nogo-vpalo-derevo/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
